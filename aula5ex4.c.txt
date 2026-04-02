@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include <math.h>
+
+int main () {
+    int t;
+    float cap, i, mont;
+    printf("Capital: ");
+    scanf("%f", &cap);
+    
+    printf("Taxa de juros (%): ");
+    scanf("%f", &i);
+    i=i/100;
+    
+    printf("Tempo: ");
+    scanf("%d", &t);
+    
+    for(int mes=1; mes<=t; mes++) {
+        mont=cap*pow((1+i),mes);
+        printf("\nMes %d - Total: %.2f", mes, mont);
+    }
+    
+    return 0;
+}

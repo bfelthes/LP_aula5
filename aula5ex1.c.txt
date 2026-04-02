@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main () {
+    int t;
+    float cap, j, mont;
+    printf("Capital: ");
+    scanf("%f", &cap);
+    
+    printf("Juros (%): ");
+    scanf("%f", &j);
+    j=j/100;
+    
+    printf("Tempo: ");
+    scanf("%d", &t);
+    
+    mont=cap*(1+j*t);
+    
+    printf("\nMontante: %.2f", mont);
+    
+    return 0;
+}
